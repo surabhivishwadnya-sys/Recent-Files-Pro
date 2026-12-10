@@ -72,7 +72,7 @@ SDM College of Engineering and Technology, Dharwad
 
 [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
 
-## 📌 Project Type
+---
 
 **Individual Project**
 
