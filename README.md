@@ -32,7 +32,19 @@ Recent Files Pro is a Windows desktop application developed using C#, WPF, and .
 
 ## 📸 Application Screenshots
 
-Screenshots of the application will be added here.
+## 📸 Application Screenshots
+
+### 1. Main Window
+![Main Window](main-window.png)
+
+### 2. File List
+![File List](file-list.png)
+
+### 3. Filters
+![Filters](filters.png)
+
+### 4. Favorites Window
+![Favorites Window](favorites-window.png)
 
 ## 📂 Project Structure
 
