@@ -71,3 +71,9 @@ Electronics and Communication Engineering Student
 SDM College of Engineering and Technology, Dharwad
 
 [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
+
+## 📌 Project Type
+
+**Individual Project**
+
+This project was independently conceptualized, developed, and implemented by me outside my academic curriculum. I was responsible for the project development, UI design, implementation, testing, and AI-assisted debugging.
