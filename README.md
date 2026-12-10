@@ -4,7 +4,13 @@ A Windows desktop application designed to help users easily access, organize, an
 
 ## 🚀 Project Overview
 
-Recent Files Pro is a desktop application developed using C#, WPF, and .NET 8. It provides a convenient way to view and manage recently accessed files through a simple graphical interface.
+Recent Files Pro is a Windows desktop application developed using C#, WPF, and .NET 8. It provides a convenient way to view and manage recently accessed files through a simple graphical interface.
+
+## 🤖 AI-Assisted Development
+
+- Developed with assistance from Google AI Studio.
+- Used AI-assisted workflows for application development, code generation, debugging, and UI improvements.
+- Reviewed and integrated the generated code into the project.
 
 ## ✨ Features
 
@@ -21,6 +27,7 @@ Recent Files Pro is a desktop application developed using C#, WPF, and .NET 8. I
 - WPF (Windows Presentation Foundation)
 - .NET 8
 - XAML
+- Google AI Studio
 - Visual Studio
 
 ## 📸 Application Screenshots
