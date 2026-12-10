@@ -1,0 +1,54 @@
+# Recent Files Pro
+
+A Windows desktop application designed to help users easily access, organize, and manage their recently used files.
+
+## 🚀 Project Overview
+
+Recent Files Pro is a desktop application developed using C#, WPF, and .NET 8. It provides a convenient way to view and manage recently accessed files through a simple graphical interface.
+
+## ✨ Features
+
+- View recently accessed files.
+- Scan and display files from selected drives.
+- Organize files for easier access.
+- Manage favorite files.
+- View file information and icons.
+- Dedicated favorites window.
+
+## 🛠️ Technologies Used
+
+- C#
+- WPF (Windows Presentation Foundation)
+- .NET 8
+- XAML
+- Visual Studio
+
+## 📸 Application Screenshots
+
+Screenshots of the application will be added here.
+
+## 📂 Project Structure
+
+- **Assets** – Application images and resources.
+- **Helpers** – Helper classes and commands.
+- **Models** – Application data models.
+- **Services** – File scanning, database and favorites services.
+- **ViewModels** – Application logic and data handling.
+- **Views** – Application user interface.
+
+## ▶️ How to Run
+
+1. Install Visual Studio with the .NET desktop development workload.
+2. Clone or download this repository.
+3. Open `Artec.csproj` in Visual Studio.
+4. Restore the required NuGet packages.
+5. Build and run the project.
+
+## 👩‍💻 Developer
+
+**Surabhi R Vishwadnya**
+
+Electronics and Communication Engineering Student  
+SDM College of Engineering and Technology, Dharwad
+
+[LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya/)
