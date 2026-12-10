@@ -70,4 +70,4 @@ Recent Files Pro is a Windows desktop application developed using C#, WPF, and .
 Electronics and Communication Engineering Student  
 SDM College of Engineering and Technology, Dharwad
 
-[LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya/)
+[LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
