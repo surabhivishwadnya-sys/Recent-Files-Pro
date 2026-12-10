@@ -1,0 +1,322 @@
+﻿<Window x:Class="RecentFilesPro.Views.FavoritesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+
+        Width="420"
+        Height="600"
+
+        AllowDrop="True"
+        DragEnter="FavoritesWindow_DragEnter"
+        Drop="FavoritesWindow_Drop"
+
+        WindowStartupLocation="Manual"
+        ResizeMode="NoResize"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True">
+
+
+    <Window.Resources>
+
+        <Style TargetType="ListViewItem">
+
+            <Setter Property="Background"
+                    Value="Transparent"/>
+
+            <Setter Property="Padding"
+                    Value="2"/>
+
+
+            <Style.Triggers>
+
+                <Trigger Property="IsMouseOver"
+                         Value="True">
+
+                    <Setter Property="Background"
+                            Value="#444444"/>
+
+                </Trigger>
+
+
+                <Trigger Property="IsSelected"
+                         Value="True">
+
+                    <Setter Property="Background"
+                            Value="#2B2B2B"/>
+
+                </Trigger>
+
+
+            </Style.Triggers>
+
+
+        </Style>
+
+
+    </Window.Resources>
+
+
+
+    <Border Background="#202020"
+            CornerRadius="20"
+            Padding="15">
+
+
+        <Grid>
+
+
+            <Grid.RowDefinitions>
+
+                <RowDefinition Height="55"/>
+
+                <RowDefinition Height="40"/>
+
+                <RowDefinition Height="35"/>
+
+                <RowDefinition Height="*"/>
+
+                <RowDefinition Height="30"/>
+
+            </Grid.RowDefinitions>
+
+
+
+            <!-- CLOSE BUTTON -->
+
+            <Button
+    Width="24"
+    Height="24"
+    HorizontalAlignment="Right"
+    VerticalAlignment="Top"
+    Margin="0,5,5,0"
+    Background="Transparent"
+    Foreground="White"
+    BorderThickness="0"
+    Click="CloseButton_Click">
+
+                <TextBlock Text="✕"
+               FontSize="10"
+               Foreground="White"/>
+
+            </Button>
+
+
+
+
+            <!-- HEADER -->
+
+
+            <StackPanel Orientation="Horizontal"
+                        VerticalAlignment="Center">
+
+
+                <Image Width="128"
+                       Height="37"
+                       Source="/Assets/artec.jpg"/>
+
+
+                <TextBlock Text="Filehub Pro"
+                           Margin="12,0,0,0"
+                           Foreground="White"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center"/>
+
+
+            </StackPanel>
+
+
+
+
+
+            <!-- SEARCH -->
+
+
+            <TextBox Grid.Row="1"
+                     Height="35"
+                     Padding="10"
+                     Text="{Binding SearchText,UpdateSourceTrigger=PropertyChanged}"
+                     Background="#2B2B2B"
+                     Foreground="White"
+                     BorderThickness="0"
+                     ToolTip="Search favorites"/>
+
+
+
+
+
+            <!-- DROP AREA -->
+
+
+            <Border Grid.Row="2"
+                    Background="#2B2B2B"
+                    CornerRadius="8">
+
+
+                <TextBlock Text="Drag files or folders here +"
+                           Foreground="#AAAAAA"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+
+
+            </Border>
+
+
+
+
+
+            <!-- LIST -->
+
+
+            <ListView Grid.Row="3"
+                      ItemsSource="{Binding Favorites}"
+                      MouseDoubleClick="Favorite_DoubleClick"
+                      Background="Transparent"
+                      BorderThickness="0">
+
+
+
+                <ListView.ItemContainerStyle>
+
+
+                    <Style TargetType="ListViewItem"
+                           BasedOn="{StaticResource {x:Type ListViewItem}}">
+
+
+                        <Setter Property="ContextMenu">
+
+
+                            <Setter.Value>
+
+
+                                <ContextMenu>
+
+
+                                    <MenuItem Header="📌 Pin to Top"
+                                              Click="Pin_Click"
+                                              Tag="{Binding}"/>
+
+
+                                    <MenuItem Header="📍 Unpin from Top"
+                                              Click="Unpin_Click"
+                                              Tag="{Binding}"/>
+
+
+                                    <Separator/>
+
+
+                                    <MenuItem Header="❌ Remove from Favorites"
+                                              Click="RemoveFavorite_Click"
+                                              Tag="{Binding}"/>
+
+
+                                </ContextMenu>
+
+
+                            </Setter.Value>
+
+
+                        </Setter>
+
+
+                    </Style>
+
+
+                </ListView.ItemContainerStyle>
+
+
+
+
+
+
+                <ListView.ItemTemplate>
+
+
+                    <DataTemplate>
+
+
+                        <Grid Height="38">
+
+
+                            <Grid.ColumnDefinitions>
+
+                                <ColumnDefinition Width="40"/>
+
+                                <ColumnDefinition Width="*"/>
+
+                                <ColumnDefinition Width="40"/>
+
+                            </Grid.ColumnDefinitions>
+
+
+
+
+                            <Image Grid.Column="0"
+                                   Source="{Binding Icon}"
+                                   Width="22"
+                                   Height="22"
+                                   VerticalAlignment="Center"/>
+
+
+
+
+                            <TextBlock Grid.Column="1"
+                                       Text="{Binding Name}"
+                                       Foreground="White"
+                                       FontSize="13"
+                                       Margin="8,0,0,0"
+                                       VerticalAlignment="Center"/>
+
+
+
+
+                            <Button Grid.Column="2"
+        Width="30"
+        Height="30"
+        Click="OpenLocation_Click"
+        Background="Transparent"
+        BorderThickness="0">
+
+                                <TextBlock Text="📂"
+               FontSize="13"
+               Foreground="White"/>
+
+                            </Button>
+
+
+
+                        </Grid>
+
+
+                    </DataTemplate>
+
+
+                </ListView.ItemTemplate>
+
+
+
+            </ListView>
+
+
+
+
+
+            <!-- STATUS -->
+
+
+            <TextBlock Grid.Row="4"
+                       Text="{Binding Favorites.Count,
+                       StringFormat='Total Favorites: {0}'}"
+                       Foreground="#AAAAAA"
+                       VerticalAlignment="Center"/>
+
+
+
+        </Grid>
+
+
+    </Border>
+
+
+</Window>
