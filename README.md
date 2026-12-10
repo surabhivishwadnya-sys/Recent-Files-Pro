@@ -8,7 +8,7 @@ Recent Files Pro is a Windows desktop application developed using C#, WPF, and .
 
 ## 🤖 AI-Assisted Development
 
-- Developed with assistance from Google AI Studio.
+- Developed with assistance from AI.
 - Used AI-assisted workflows for application development, code generation, debugging, and UI improvements.
 - Reviewed and integrated the generated code into the project.
 
